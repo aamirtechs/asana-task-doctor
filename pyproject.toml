@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asana-task-doctor"
+version = "1.0.0"
+description = "Offline auditor for an Asana project CSV export: overdue, unassigned, stale and very old open tasks, duplicate task ids and names, orphaned subtasks, parents completed over open subtasks, stale dependencies, section and completed contradictions"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+asana-task-doctor = "asana_task_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["asana_task_doctor"]

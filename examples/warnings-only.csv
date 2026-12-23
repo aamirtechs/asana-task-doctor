@@ -1,0 +1,13 @@
+Task ID,Created At,Completed At,Last Modified,Name,Section/Column,Assignee,Assignee Email,Start Date,Due Date,Tags,Notes,Projects,Parent Task,Blocked By,Blocking
+3001,2026-08-01,,2026-11-01,Refresh help center,In Progress,Ana Ruiz,ana@example.com,,2027-01-15,docs,Old articles to refresh.,Website Relaunch,,,
+3002,2026-12-10,,2026-12-20,Triage support inbox,To Do,,,,2027-01-05,support,Weekly inbox triage.,Website Relaunch,,,
+3003,,,2026-12-20,Plan team offsite,To Do,Sara Kim,sara@example.com,,,planning,Venue shortlist started.,Website Relaunch,,,
+3004,2026-12-08,,2026-12-20,Write launch post,To Do,Sara Kim,sara@example.com,,2027-01-10,copy,First draft.,Website Relaunch,,,
+3005,2026-12-09,,2026-12-21,Write launch post,To Do,Tom Reed,tom@example.com,,2027-01-11,copy,Second draft.,Website Relaunch,,,
+3006,2026-12-12,,2026-12-20,Update pricing page,In Progress,Maya Chen,maya@example.com,,2027-01-06,,,Website Relaunch,,,
+3007,2026-12-11,,2026-12-20,Review analytics setup,To Do,Tom Reed,,,2027-01-07,data,Check event names.,Website Relaunch,,,
+3008,2026-12-13,,2026-12-21,Prepare board update,To Do,,ghost@example.com,,2027-01-09,ops,Slides for the board.,Website Relaunch,,,
+3009,2026-12-01,2026-12-18,2026-12-18,Ship pricing page,Done,Sara Kim,sara@example.com,,2026-12-12,release,Pricing page shipped.,Website Relaunch,,,
+3010,2026-12-10,,2026-12-20,Archive old campaigns,Done,Ana Ruiz,ana@example.com,,2027-01-04,marketing,Campaigns to archive.,Website Relaunch,,,
+3011,2026-12-05,2026-12-19,2026-12-19,Fix signup form,In Progress,Tom Reed,tom@example.com,,2026-12-22,bug,Form validation fixed.,Website Relaunch,,,
+3012,2026-12-14,,2026-12-21,Announce pricing change,To Do,Maya Chen,maya@example.com,,2027-01-13,marketing,Announcement draft.,Website Relaunch,,"Ship pricing page, Imaginary task",

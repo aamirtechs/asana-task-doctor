@@ -1,0 +1,11 @@
+Task ID,Created At,Completed At,Last Modified,Name,Section/Column,Assignee,Assignee Email,Start Date,Due Date,Tags,Notes,Projects,Parent Task,Blocked By,Blocking
+2001,2026-12-01,,2026-12-20,Design homepage hero,In Progress,Ana Ruiz,ana@example.com,2026-12-05,2027-01-10,design,Hero mockups for review.,Website Relaunch,,,
+2002,2026-12-02,,2026-12-21,Write homepage copy,To Do,Sara Kim,sara@example.com,,2027-01-12,copy,Draft copy in the doc.,Website Relaunch,,Design homepage hero,
+2003,2026-12-03,,2026-12-19,Homepage hero illustration,To Do,Tom Reed,tom@example.com,,2027-01-08,design,Illustration brief attached.,Website Relaunch,Design homepage hero,,
+2004,2026-11-20,2026-12-10,2026-12-10,Set up staging site,Done,Maya Chen,maya@example.com,2026-11-20,2026-12-12,infra,Staging is live.,Website Relaunch,,,
+2005,2026-11-25,2026-12-15,2026-12-15,Migrate blog posts,Done,Sara Kim,sara@example.com,,2026-12-18,content,All posts migrated.,Website Relaunch,,,
+2006,2026-12-10,,2026-12-22,Plan launch email,In Progress,Maya Chen,maya@example.com,2026-12-15,2027-01-05,marketing,Email outline drafted.,Website Relaunch,,,Write homepage copy
+2007,2026-12-08,,2026-12-18,Audit checkout flow,To Do,Ana Ruiz,ana@example.com,,2027-01-15,checkout,Walk the full checkout.,Mobile App,,,
+2008,2026-12-12,,2026-12-22,Fix push notifications,In Progress,Tom Reed,tom@example.com,2026-12-12,2026-12-30,mobile,Token refresh bug.,Mobile App,,,
+2009,2026-12-01,2026-12-20,2026-12-20,Publish release notes,Done,Ana Ruiz,ana@example.com,,2026-12-21,release,Notes published.,Mobile App,,,
+2010,2026-12-15,,2026-12-22,Book user interviews,To Do,Sara Kim,sara@example.com,,2027-01-20,research,Five users to recruit.,Mobile App,,,
